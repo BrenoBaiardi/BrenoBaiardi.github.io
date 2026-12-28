@@ -167,7 +167,7 @@ dt { font-weight: 600; }
 }
 
 /* Print: also the source of the downloadable PDF */
-@page { size: A4; margin: 14mm 16mm; }
+@page { size: A4; margin: 11mm 15mm; }
 
 @media print {
   :root, :root[data-theme], :root:not([data-theme="light"]) {
@@ -178,7 +178,7 @@ dt { font-weight: 600; }
     --line: #cfd8df;
     --test: #08756f;
   }
-  body { font-size: 10pt; line-height: 1.42; }
+  body { font-size: 9.5pt; line-height: 1.38; }
   .topbar, .curves, .button, .skip { display: none; }
   .wrap { width: 100%; }
   .hero { padding: 0 0 5mm; }
@@ -187,12 +187,12 @@ dt { font-weight: 600; }
   .summary { font-size: 10.5pt; margin-top: 3mm; max-width: none; }
   .contact { margin-top: 3mm; gap: 1mm 6mm; }
   .contact a, h3 a { text-decoration: none; }
-  .section { display: block; padding-block: 4mm; }
+  .section { display: block; padding-block: 3mm; }
   h2 { font-size: 14pt; margin-bottom: 2.5mm; break-after: avoid; }
   h3 { font-size: 11pt; }
   .jobs { display: block; }
   .job { grid-template-columns: 38mm 1fr; gap: 0 4mm; break-inside: avoid; }
-  .job + .job { margin-top: 4mm; }
+  .job + .job { margin-top: 3mm; }
   .job ul, .section h3 + ul { margin-top: 1mm; }
   li + li { margin-top: 0.5mm; }
   ul { max-width: none; }
