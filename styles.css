@@ -59,6 +59,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* Top bar */
 .topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.25rem; }
 .topbar nav { display: flex; gap: clamp(0.9rem, 3vw, 1.75rem); }
+.controls { display: flex; align-items: center; gap: clamp(0.9rem, 3vw, 1.75rem); }
 .topbar a { text-decoration: none; padding-block: 0.4rem; }
 .topbar a:hover { text-decoration: underline; }
 .topbar button {
@@ -136,7 +137,8 @@ dt { font-weight: 600; }
 }
 
 @media (max-width: 38rem) {
-  .topbar { flex-wrap: wrap; row-gap: 0; }
+  .topbar { flex-wrap: wrap; row-gap: 0; font-size: 1rem; }
+  .topbar nav { flex-wrap: wrap; column-gap: 0.75rem; row-gap: 0; }
   .job, .facts div { grid-template-columns: 1fr; }
 }
 

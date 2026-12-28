@@ -5,7 +5,8 @@ const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
 const currentTheme = () => root.dataset.theme || (systemDark.matches ? "dark" : "light");
 
 function updateLabel() {
-  button.textContent = currentTheme() === "dark" ? "Light theme" : "Dark theme";
+  // Each page supplies the labels in its own language.
+  button.textContent = currentTheme() === "dark" ? button.dataset.toLight : button.dataset.toDark;
 }
 
 button.addEventListener("click", () => {
