@@ -2,7 +2,7 @@
 
 Live at https://brenobaiardi.github.io
 
-A resume site in English and Portuguese, in plain HTML, CSS and JavaScript, with no dependencies or build step.
+A resume site in English and Portuguese, in plain HTML, CSS and JavaScript, with no build step. The only external files are the two language flags, loaded from [flag-icons](https://github.com/lipis/flag-icons) 7.10.0 through the jsDelivr CDN.
 
 - `index.html`: English content
 - `pt/index.html`: Portuguese content

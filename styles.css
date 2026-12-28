@@ -70,7 +70,7 @@ a:hover { text-decoration-thickness: 2px; }
   padding-inline: 0.6rem;
   border-radius: 0.4rem;
 }
-.lang-switch img { width: 1.35rem; height: 0.95rem; object-fit: cover; border-radius: 2px; }
+.lang-switch img { width: 1.25rem; height: auto; border-radius: 2px; }
 
 /* One brief highlight, a second after load, to point out the other language. */
 @media (prefers-reduced-motion: no-preference) {
