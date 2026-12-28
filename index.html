@@ -6,9 +6,12 @@
   <title>Breno Cesar Baiardi | Software Developer with a QA background</title>
   <meta name="description" content="Resume of Breno Cesar Baiardi, a software developer in São Paulo with a background in API testing, test automation, payments and telecom.">
   <meta property="og:title" content="Breno Cesar Baiardi | Software Developer with a QA background">
-  <meta property="og:description" content="JavaScript, Python, API testing and test automation. Based in São Paulo, Brazil.">
+  <meta property="og:description" content="Java, JavaScript, Python, API testing and test automation. Based in São Paulo, Brazil.">
   <meta property="og:type" content="website">
   <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="en" href="https://brenobaiardi.github.io/">
+  <link rel="alternate" hreflang="pt-BR" href="https://brenobaiardi.github.io/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://brenobaiardi.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script>
     // Apply a saved theme before first paint to avoid a flash.
@@ -30,7 +33,10 @@
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
     </nav>
-    <button id="theme-toggle" type="button" hidden>Dark theme</button>
+    <div class="controls">
+      <a class="lang-switch" href="pt/index.html" lang="pt-BR" hreflang="pt-BR"><img src="https://cdn.jsdelivr.net/npm/flag-icons@7.10.0/flags/4x3/br.svg" alt="" width="20" height="15">Portugu&ecirc;s</a>
+      <button id="theme-toggle" type="button" data-to-dark="Dark theme" data-to-light="Light theme" hidden>Dark theme</button>
+    </div>
   </header>
 
   <main id="main">
@@ -70,6 +76,7 @@
             <p class="company">Alianza, Inc. · São Paulo</p>
             <ul>
               <li>Test APIs and integration contracts between services that provision telecom devices such as IP phones, using Postman and Apidog.</li>
+              <li>Work mainly with Java and IntelliJ IDEA.</li>
               <li>Work with automated end-to-end tests in Java and Apidog CLI, some of which run in CI pipelines.</li>
               <li>Use Buildkite and GitHub Actions for continuous integration.</li>
             </ul>
@@ -82,7 +89,7 @@
             <h3>Software Developer</h3>
             <p class="company">Cielo · São Paulo</p>
             <ul>
-              <li>Developed automated functional tests.</li>
+              <li>Developed automated functional tests, working mainly with Java and IntelliJ IDEA.</li>
               <li>Implemented and maintained the quality pipeline, using GitLab CI.</li>
               <li>Worked on process improvements focused on quality and compliance with internal and external technical specifications.</li>
             </ul>
@@ -161,7 +168,7 @@
     <section id="skills" class="wrap section">
       <h2>Skills</h2>
       <dl class="facts">
-        <div><dt>Development</dt><dd>JavaScript, Python, Java, Git, Claude Code</dd></div>
+        <div><dt>Development</dt><dd>Java, JavaScript, Python, Git, IntelliJ IDEA, Claude Code</dd></div>
         <div><dt>CI/CD</dt><dd>GitHub Actions, Buildkite, GitLab CI</dd></div>
         <div><dt>Quality</dt><dd>API, contract and end-to-end testing, test automation, test case design, Postman, Apidog, Jest</dd></div>
         <div><dt>Domains</dt><dd>VoIP, IP phone provisioning, card payments, POS terminals, TEF, ISO 8583</dd></div>

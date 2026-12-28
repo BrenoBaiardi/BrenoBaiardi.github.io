@@ -59,8 +59,29 @@ a:hover { text-decoration-thickness: 2px; }
 /* Top bar */
 .topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.25rem; }
 .topbar nav { display: flex; gap: clamp(0.9rem, 3vw, 1.75rem); }
+.controls { display: flex; align-items: center; gap: clamp(0.9rem, 3vw, 1.75rem); }
 .topbar a { text-decoration: none; padding-block: 0.4rem; }
 .topbar a:hover { text-decoration: underline; }
+.topbar .lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-inline: -0.6rem;
+  padding-inline: 0.6rem;
+  border-radius: 0.4rem;
+}
+.lang-switch img { width: 1.25rem; height: auto; border-radius: 2px; }
+
+/* One brief highlight, a second after load, to point out the other language. */
+@media (prefers-reduced-motion: no-preference) {
+  .lang-switch { animation: lang-hint 1.4s ease-in-out 1s 1; }
+}
+@keyframes lang-hint {
+  30%, 60% {
+    background-color: color-mix(in srgb, var(--test) 28%, transparent);
+    box-shadow: 0 0 0 2px var(--test);
+  }
+}
 .topbar button {
   font: inherit;
   color: var(--muted);
@@ -136,7 +157,8 @@ dt { font-weight: 600; }
 }
 
 @media (max-width: 38rem) {
-  .topbar { flex-wrap: wrap; row-gap: 0; }
+  .topbar { flex-wrap: wrap; row-gap: 0; font-size: 0.95rem; }
+  .topbar nav { flex-wrap: wrap; column-gap: 0.65rem; row-gap: 0; }
   .job, .facts div { grid-template-columns: 1fr; }
 }
 
