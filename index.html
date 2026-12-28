@@ -25,8 +25,8 @@
 
   <header class="topbar wrap">
     <nav aria-label="Sections">
-      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
     </nav>
@@ -59,25 +59,6 @@
       </svg>
     </div>
 
-    <section id="projects" class="wrap section">
-      <h2>Projects</h2>
-      <div class="jobs">
-        <article class="job">
-          <p class="dates">Apr 2025 – Present</p>
-          <div>
-            <h3><a href="https://github.com/BrenoBaiardi/ikrpg">IKRPG for Foundry VTT</a></h3>
-            <p class="company">Open source · JavaScript, Jest, GitHub Actions</p>
-            <ul>
-              <li>Created and maintain a game system that brings the Iron Kingdoms tabletop RPG to the Foundry virtual tabletop, with character sheets, dice rolls and combat automation.</li>
-              <li>Covered it with more than 300 automated tests, which run on every pull request and before each release.</li>
-              <li>Automated releases with GitHub Actions, including a check that the version matches the release tag.</li>
-              <li>Added English and Brazilian Portuguese versions, and use Claude as a coding partner.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <section id="experience" class="wrap section">
       <h2>Experience</h2>
       <div class="jobs">
@@ -102,7 +83,7 @@
             <p class="company">Cielo · São Paulo</p>
             <ul>
               <li>Developed automated functional tests.</li>
-              <li>Implemented and maintained the quality pipeline.</li>
+              <li>Implemented and maintained the quality pipeline, using GitLab CI.</li>
               <li>Worked on process improvements focused on quality and compliance with internal and external technical specifications.</li>
             </ul>
           </div>
@@ -151,6 +132,26 @@
             <ul>
               <li>Developed Python scripts for the Photovoltaic Devices Group that read data from two different spectroradiometers and merged it into a single spectral curve.</li>
               <li>Applied interpolation, averaging and unit conversion while preserving the integrity of the measurements.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <h2>Relevant Projects</h2>
+      <div class="jobs">
+        <article class="job">
+          <p class="dates">Apr 2025 – Present</p>
+          <div>
+            <h3><a href="https://github.com/BrenoBaiardi/ikrpg">IKRPG for Foundry VTT</a></h3>
+            <p class="company">Open source · JavaScript, Jest, GitHub Actions</p>
+            <ul>
+              <li>Created and maintain a system module that brings the Iron Kingdoms tabletop RPG to the Foundry virtual tabletop, with character sheets, dice rolls and combat automation.</li>
+              <li>Built it to fit the interface Foundry provides for module development, including its manifest format, document and sheet classes, and event hooks.</li>
+              <li>Covered it with more than 300 automated tests, which run on every pull request and before each release.</li>
+              <li>Automated releases with GitHub Actions, including a check that the version matches the release tag.</li>
+              <li>Added English and Brazilian Portuguese versions, and use Claude as a coding partner.</li>
             </ul>
           </div>
         </article>
