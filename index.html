@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Breno Cesar Baiardi | Software Developer with a QA background</title>
+  <meta name="description" content="Resume of Breno Cesar Baiardi, a software developer in São Paulo with a background in test automation, payment systems and Python.">
+  <meta property="og:title" content="Breno Cesar Baiardi | Software Developer with a QA background">
+  <meta property="og:description" content="Test automation, payment systems and Python. Based in São Paulo, Brazil.">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    // Apply a saved theme before first paint to avoid a flash.
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar wrap">
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+    </nav>
+    <button id="theme-toggle" type="button" hidden>Dark theme</button>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <h1>Breno Cesar Baiardi</h1>
+      <p class="role">Software developer with a QA background</p>
+      <p class="summary">I started out writing Python for solar cell research, then spent years testing and automating payment systems. Now I want to put that testing knowledge to work building software.</p>
+
+      <address class="contact">
+        <a class="button" href="Breno-Baiardi-Resume.pdf" download>Download PDF</a>
+        <a href="mailto:brenocbo@gmail.com">brenocbo@gmail.com</a>
+        <a href="https://www.linkedin.com/in/brenobaiardi">linkedin.com/in/brenobaiardi</a>
+        <span>São Paulo, Brazil</span>
+      </address>
+    </section>
+
+    <!-- Two curves joining into one: a nod to the spectral-curve work at INPE. -->
+    <div class="curves" aria-hidden="true">
+      <span class="label label-test">Testing</span>
+      <span class="label label-dev">Development</span>
+      <svg viewBox="0 0 1200 240" preserveAspectRatio="none">
+        <path class="test" d="M0 84 C70 84 90 30 150 30 S230 100 300 92 S390 42 450 48 S560 120 700 120"/>
+        <path class="dev" d="M0 190 C80 190 110 150 180 156 S280 218 350 210 S470 150 530 154 S610 120 700 120"/>
+        <path class="joined" d="M700 120 C800 120 830 62 920 62 S1060 96 1200 40"/>
+      </svg>
+    </div>
+
+    <section id="experience" class="wrap section">
+      <h2>Experience</h2>
+      <div class="jobs">
+
+        <article class="job">
+          <p class="dates">Nov 2023 – Present</p>
+          <div>
+            <h3>QA Engineer</h3>
+            <p class="company">Alianza, Inc. · São Paulo</p>
+          </div>
+        </article>
+
+        <article class="job">
+          <p class="dates">Oct 2021 – Nov 2023</p>
+          <div>
+            <h3>Software Developer</h3>
+            <p class="company">Cielo · São Paulo</p>
+            <ul>
+              <li>Developed automated functional tests.</li>
+              <li>Implemented and maintained the quality pipeline.</li>
+              <li>Worked on process improvements focused on quality and compliance with internal and external technical specifications.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <p class="dates">Oct 2020 – Oct 2021</p>
+          <div>
+            <h3>Test Automation Consultant</h3>
+            <p class="company">Link Consulting · São Paulo</p>
+            <ul>
+              <li>Built automated functional tests for the Cielo project, verifying the behavior of applications running on POS terminals.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <p class="dates">Sep 2019 – Oct 2020</p>
+          <div>
+            <h3>TS Associate</h3>
+            <p class="company">UL · Greater São Paulo</p>
+            <ul>
+              <li>Worked as a test analyst on the SafraPay project, running functional tests on POS payment terminals and electronic funds transfer (TEF) solutions.</li>
+              <li>Wrote new tests and improved the test script based on acquirer, card network and ISO 8583 specifications.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <p class="dates">May 2018 – Aug 2019</p>
+          <div>
+            <h3>Test Consultant</h3>
+            <p class="company">Link Consulting · Greater São Paulo</p>
+            <ul>
+              <li>Built, ran and validated credit card transaction tests between Elo’s partners, issuers and acquirers for the New Elo project.</li>
+              <li>Helped maintain wHTT, a testing tool developed by UL, and created its test cases, transaction data and card data.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <p class="dates">Jan 2017 – Dec 2017</p>
+          <div>
+            <h3>Software Developer, Research Fellow</h3>
+            <p class="company">INPE, Brazil’s National Institute for Space Research · São José dos Campos</p>
+            <ul>
+              <li>Developed Python scripts for the Photovoltaic Devices Group that read data from two different spectroradiometers and merged it into a single spectral curve.</li>
+              <li>Applied interpolation, averaging and unit conversion while preserving the integrity of the measurements.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap section">
+      <h2>Skills</h2>
+      <dl class="facts">
+        <div><dt>Development</dt><dd>Python, scripting, data processing</dd></div>
+        <div><dt>Quality</dt><dd>Test automation, functional testing, test case design, quality pipelines</dd></div>
+        <div><dt>Domains</dt><dd>Card payments, POS terminals, TEF, ISO 8583, VoIP</dd></div>
+        <div><dt>Languages</dt><dd>Portuguese and English (native or bilingual), Spanish (elementary)</dd></div>
+      </dl>
+    </section>
+
+    <section id="education" class="wrap section">
+      <h2>Education</h2>
+      <div>
+        <h3>Technology degree in Systems Analysis and Development</h3>
+        <p class="company">Fatec São José dos Campos · 2015 – 2017</p>
+
+        <h3 class="spaced">Courses and certificates</h3>
+        <ul>
+          <li>Python</li>
+          <li>Python 3, Part 2: Advancing in the Language</li>
+          <li>Swift Programming Fundamentals and Practice, 60 hours (Hack a Truck)</li>
+          <li>Understand Your Data with R</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
