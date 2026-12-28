@@ -136,6 +136,7 @@ dt { font-weight: 600; }
 }
 
 @media (max-width: 38rem) {
+  .topbar { flex-wrap: wrap; row-gap: 0; }
   .job, .facts div { grid-template-columns: 1fr; }
 }
 
@@ -163,7 +164,7 @@ dt { font-weight: 600; }
   .role { font-size: 13pt; margin-top: 1mm; }
   .summary { font-size: 10.5pt; margin-top: 3mm; max-width: none; }
   .contact { margin-top: 3mm; gap: 1mm 6mm; }
-  .contact a { text-decoration: none; }
+  .contact a, h3 a { text-decoration: none; }
   .section { display: block; padding-block: 4mm; }
   h2 { font-size: 14pt; margin-bottom: 2.5mm; break-after: avoid; }
   h3 { font-size: 11pt; }
